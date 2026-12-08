@@ -1,0 +1,1150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Chignahuapan, Pueblo Mágico de la Sierra Norte de Puebla. Descubre su laguna, su kiosco mudéjar, sus aguas termales, sus esferas navideñas y su Festival de la Luz y la Vida.">
+  <meta name="theme-color" content="#0B2B22">
+  <meta property="og:title" content="Chignahuapan · Pueblo Mágico de Puebla">
+  <meta property="og:description" content="Nueve ojos de agua. Un pueblo que brilla. Descubre Chignahuapan.">
+  <meta property="og:image" content="img/og-image.jpg">
+  <meta property="og:type" content="website">
+  <title>Chignahuapan · Pueblo Mágico de Puebla</title>
+
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+  <!--
+    ============================================================
+    CHIGNAHUAPAN · PUEBLO MÁGICO
+    ------------------------------------------------------------
+    · Los textos se editan directamente en este archivo.
+    · Las imágenes están en la carpeta /img. Para reemplazar una,
+      conserva el mismo nombre de archivo o cambia el atributo src.
+    · Los colores se cambian en css/estilos.css (variables :root).
+    · Guía paso a paso: README.md
+    ============================================================
+  -->
+
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- Sprite de iconos -->
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="logo-mark" viewBox="0 0 64 64">
+      <circle cx="32" cy="34" r="25" fill="none" stroke="currentColor" stroke-width=".7" stroke-dasharray="2 4" opacity=".65"/>
+      <circle cx="32" cy="34" r="20" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <path d="M32 4v11" stroke="currentColor" stroke-width="1.6"/>
+      <rect x="27.5" y="14" width="9" height="4" rx="1.5" fill="currentColor"/>
+      <path d="m18 44 7-11 4 5 5-8 12 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 4v15M6 13l6 6 6-6"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 20V5M6 11l6-6 6 6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.4"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="15" rx="2"/><path d="M7 3.5v4M17 3.5v4M3.5 10h17"/></symbol>
+    <symbol id="i-mountain" viewBox="0 0 24 24"><path d="m3 19 6.5-11 4 7 2.5-4.5L21 19H3Z"/></symbol>
+    <symbol id="i-water" viewBox="0 0 24 24"><path d="M3 8c2.5-2 4.5-2 7 0s4.5 2 7 0 3-2 4 0M3 13c2.5-2 4.5-2 7 0s4.5 2 7 0 3-2 4 0M3 18c2.5-2 4.5-2 7 0s4.5 2 7 0 3-2 4 0"/></symbol>
+    <symbol id="i-church" viewBox="0 0 24 24"><path d="M4 21V10l8-5 8 5v11M9 21v-5h6v5M12 3v4M10 5h4"/></symbol>
+    <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="m12 3 1.4 4.6L18 9l-4.6 1.4L12 15l-1.4-4.6L6 9l4.6-1.4L12 3Z"/><path d="m18.5 15 .7 2.3 2.3.7-2.3.7-.7 2.3-.7-2.3-2.3-.7 2.3-.7.7-2.3Z"/></symbol>
+    <symbol id="i-ornament" viewBox="0 0 24 24"><circle cx="12" cy="14" r="6.5"/><path d="M12 2v5M10 7h4"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C13 4 7 7 5 13c-1 3 1 6 4 6 6 0 10-6 11-15Z"/><path d="M5 19c2-5 5-8 10-10"/></symbol>
+    <symbol id="i-thermo" viewBox="0 0 24 24"><path d="M10 14.5V5a2 2 0 1 1 4 0v9.5a4 4 0 1 1-4 0Z"/><path d="M12 9v6"/></symbol>
+    <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2"/><circle cx="18" cy="18" r="2"/><path d="M8 6h6a4 4 0 0 1 0 8H9a3 3 0 0 0 0 6h6"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2.2 5.1-5.1 2.2 2.2-5.1 5.1-2.2Z"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M5 21h14"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></symbol>
+    <symbol id="i-ticket" viewBox="0 0 24 24"><path d="M3 8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2 2 2 0 0 0 0 4 2 2 0 0 1-2 2H5a2 2 0 0 1-2-2 2 2 0 0 0 0-4Z"/><path d="M9 6v10"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 5.6a5.5 5.5 0 0 0-7.8 0L12 6.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 22l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8Z"/></symbol>
+  </svg>
+
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       CABECERA
+  ========================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Chignahuapan, ir al inicio">
+        <span class="brand-mark"><svg aria-hidden="true"><use href="#logo-mark"></use></svg></span>
+        <span class="brand-text">
+          <strong>Chignahuapan</strong>
+          <small>Pueblo Mágico · Puebla</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+        <a href="#descubre">Descubre</a>
+        <a href="#atractivos">Atractivos</a>
+        <a href="#esferas">Esferas</a>
+        <a href="#festival">Festival</a>
+        <a href="#sabores">Sabores</a>
+        <a href="#planifica">Planifica</a>
+        <a href="#galeria">Galería</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-gold btn-small header-cta" href="#taller">
+          <svg class="icon" aria-hidden="true"><use href="#i-sparkles"></use></svg>
+          Diseña tu esfera
+        </a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
+          <svg class="icon icon-menu" aria-hidden="true"><use href="#i-menu"></use></svg>
+          <svg class="icon icon-close" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu">
+      <nav class="mobile-nav" aria-label="Navegación móvil">
+        <a href="#descubre"><span>01</span>Descubre</a>
+        <a href="#atractivos"><span>02</span>Atractivos</a>
+        <a href="#esferas"><span>03</span>Esferas</a>
+        <a href="#festival"><span>04</span>Festival</a>
+        <a href="#taller"><span>05</span>Diseña tu esfera</a>
+        <a href="#sabores"><span>06</span>Sabores</a>
+        <a href="#planifica"><span>07</span>Planifica</a>
+        <a href="#galeria"><span>08</span>Galería</a>
+      </nav>
+      <a class="btn btn-gold mobile-menu-cta" href="#taller">Diseña tu esfera</a>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- =========================================================
+         HERO
+    ========================================================== -->
+    <section class="hero" id="inicio" aria-label="Portada">
+      <div class="hero-slides" id="hero-slides" aria-hidden="true">
+        <figure class="hero-slide is-active">
+          <img src="img/hero-1.jpg" alt="" fetchpriority="high">
+        </figure>
+        <figure class="hero-slide">
+          <img src="img/hero-2.jpg" alt="" loading="lazy">
+        </figure>
+        <figure class="hero-slide">
+          <img src="img/hero-3.jpg" alt="" loading="lazy">
+        </figure>
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-grain" aria-hidden="true"></div>
+
+      <div class="hero-ornaments" aria-hidden="true">
+        <span class="ornament ornament-a"><i></i></span>
+        <span class="ornament ornament-b"><i></i></span>
+        <span class="ornament ornament-c"><i></i></span>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow eyebrow-light">
+            <span class="eyebrow-line"></span>
+            Sierra Norte de Puebla · México
+          </p>
+          <h1>
+            Chignahuapan
+            <em>donde la magia<br>se hace a mano.</em>
+          </h1>
+          <p class="hero-lead">
+            Nueve ojos de agua, un kiosco de madera único en México y más de 200 talleres
+            donde el vidrio soplado se vuelve luz. Un Pueblo Mágico para llegar sin prisa
+            y quedarse sin reloj.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="#descubre">
+              Descubre el pueblo
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"></use></svg>
+            </a>
+            <a class="btn btn-ghost-light" href="#taller">
+              <svg class="icon" aria-hidden="true"><use href="#i-sparkles"></use></svg>
+              Diseña tu esfera
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-seal" aria-hidden="true">
+          <svg viewBox="0 0 220 220" class="seal-svg">
+            <defs>
+              <path id="seal-top" d="M 28 110 A 82 82 0 0 1 192 110"></path>
+            </defs>
+            <circle cx="110" cy="110" r="103" fill="none" stroke="currentColor" stroke-width="1"></circle>
+            <circle cx="110" cy="110" r="93" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2 6"></circle>
+            <text class="seal-text"><textPath href="#seal-top" startOffset="50%" text-anchor="middle">CHIGNAHUAPAN · PUEBLA</textPath></text>
+            <g transform="translate(110 108)">
+              <circle r="29" fill="none" stroke="currentColor" stroke-width="1"></circle>
+              <path d="M0-42v13" stroke="currentColor" stroke-width="1.4"></path>
+              <rect x="-5" y="-31" width="10" height="4" rx="1.5" fill="currentColor"></rect>
+              <path d="m-16 8 8-12 4.5 5.5L2-7l14 15" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"></path>
+            </g>
+            <text x="110" y="160" text-anchor="middle" class="seal-small">PUEBLO MÁGICO</text>
+            <text x="110" y="178" text-anchor="middle" class="seal-year">2012</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="container hero-bottom">
+        <div class="hero-facts">
+          <div class="hero-fact">
+            <strong>2,282 <span>m</span></strong>
+            <small>entre pinos y niebla</small>
+          </div>
+          <div class="hero-fact">
+            <strong>+200</strong>
+            <small>talleres de esferas</small>
+          </div>
+          <div class="hero-fact">
+            <strong>70 <span>M</span></strong>
+            <small>esferas al año</small>
+          </div>
+        </div>
+
+        <div class="hero-slide-nav">
+          <span class="hero-slide-caption" id="hero-caption">Plaza de Armas · Kiosco mudéjar</span>
+          <div class="hero-dots" id="hero-dots" role="tablist" aria-label="Imágenes de portada">
+            <button class="hero-dot is-active" type="button" data-slide="0" role="tab" aria-selected="true" aria-label="Ver la plaza de Armas"></button>
+            <button class="hero-dot" type="button" data-slide="1" role="tab" aria-selected="false" aria-label="Ver el Salto de Quetzalapan"></button>
+            <button class="hero-dot" type="button" data-slide="2" role="tab" aria-selected="false" aria-label="Ver el kiosco de noche"></button>
+          </div>
+        </div>
+      </div>
+
+      <a class="hero-scroll" href="#descubre" aria-label="Bajar a la siguiente sección">
+        <span>Desliza para descubrir</span>
+        <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"></use></svg>
+      </a>
+    </section>
+
+    <!-- =========================================================
+         01 · DESCUBRE
+    ========================================================== -->
+    <section class="section intro" id="descubre">
+      <div class="container intro-grid">
+        <div class="intro-copy reveal">
+          <p class="eyebrow"><span class="eyebrow-num">01</span> Un pueblo con nueve aguas</p>
+          <h2 class="display">La magia aquí no se visita. <em>Se descubre despacio.</em></h2>
+          <p class="lead">
+            Chignahuapan significa «sobre las nueve aguas». Y el nombre no exagera:
+            manantiales, lagunas y cascadas rodean un centro histórico de techos rojos,
+            portales y calles donde todavía se escucha el martillo del artesano.
+          </p>
+          <p>
+            A poco más de dos horas de Puebla y de la Ciudad de México, este Pueblo Mágico
+            combina la fiesta de la esfera navideña con la calma de la Sierra Norte.
+            Ven por un día; quédate por la luz.
+          </p>
+
+          <div class="intro-facts">
+            <div><strong>2012</strong><span>Pueblo Mágico</span></div>
+            <div><strong>9</strong><span>ojos de agua</span></div>
+            <div><strong>14–18°</strong><span>clima templado</span></div>
+          </div>
+
+          <a class="link-arrow" href="#atractivos">
+            Conoce sus atractivos
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+          </a>
+        </div>
+
+        <div class="intro-media reveal" style="--delay:.12s">
+          <figure class="intro-main">
+            <img src="img/intro-parroquia.jpg" alt="Torre y cúpula de la Parroquia de Santiago Apóstol de Chignahuapan bajo un cielo azul">
+            <figcaption>Parroquia de Santiago Apóstol · siglo XVI</figcaption>
+          </figure>
+          <figure class="intro-small">
+            <img src="img/intro-kiosco.jpg" alt="Kiosco mudéjar de Chignahuapan entre árboles de la plaza">
+            <figcaption>Kiosco mudéjar · Plaza de Armas</figcaption>
+          </figure>
+          <figure class="intro-placa">
+            <img src="img/intro-placa.jpg" alt="Placa oficial de Chignahuapan como Pueblo Mágico">
+            <figcaption><span>Pueblo Mágico</span><strong>Desde 2012</strong></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         02 · ATRACTIVOS
+    ========================================================== -->
+    <section class="section attractions" id="atractivos">
+      <div class="container">
+        <header class="section-head split reveal">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-num">02</span> Seis paradas</p>
+            <h2 class="display">Atractivos que se quedan contigo.</h2>
+          </div>
+          <p class="section-intro">
+            Del agua que da nombre al pueblo al taller donde nace una esfera.
+            Filtra por tu plan y abre cada tarjeta para leer los detalles.
+          </p>
+        </header>
+
+        <div class="filters reveal" role="group" aria-label="Filtrar atractivos por categoría">
+          <button class="filter is-active" type="button" data-filter="todos" aria-pressed="true">Todo <span>06</span></button>
+          <button class="filter" type="button" data-filter="naturaleza" aria-pressed="false">Naturaleza</button>
+          <button class="filter" type="button" data-filter="cultura" aria-pressed="false">Cultura y fe</button>
+          <button class="filter" type="button" data-filter="bienestar" aria-pressed="false">Bienestar</button>
+          <button class="filter" type="button" data-filter="aventura" aria-pressed="false">Aventura</button>
+          <button class="filter" type="button" data-filter="artesania" aria-pressed="false">Artesanía</button>
+        </div>
+
+        <div class="attraction-grid" id="attraction-grid">
+
+          <article class="attraction-card attraction-card--featured reveal" data-category="naturaleza">
+            <button class="attraction-media" type="button" data-attraction="laguna" aria-label="Ver detalles de la Laguna de Chignahuapan">
+              <img src="img/atractivo-laguna.jpg" alt="Aguas tranquilas de la Laguna de Chignahuapan con la orilla arbolada al fondo" loading="lazy">
+              <span class="tag tag-nature">Naturaleza</span>
+              <span class="card-index">01</span>
+            </button>
+            <div class="attraction-body">
+              <p class="card-kicker">Nueve ojos de agua</p>
+              <h3>Laguna de Chignahuapan</h3>
+              <p class="card-text">
+                A cinco minutos del centro, un espejo de agua formado por nueve manantiales.
+                Lancha, pesca de trucha y atardeceres que se quedan.
+              </p>
+              <div class="card-meta">
+                <span><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg> 5 min del centro</span>
+                <span><svg class="icon" aria-hidden="true"><use href="#i-ticket"></use></svg> Entrada libre</span>
+              </div>
+              <button class="link-arrow link-arrow--button" type="button" data-attraction="laguna">
+                Descubrir
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="attraction-card reveal" data-category="cultura" style="--delay:.06s">
+            <button class="attraction-media" type="button" data-attraction="basilica" aria-label="Ver detalles de la Basílica de la Inmaculada">
+              <img src="img/atractivo-basilica.jpg" alt="Fachada de la Basílica de la Inmaculada Concepción de Chignahuapan" loading="lazy">
+              <span class="tag tag-culture">Cultura y fe</span>
+              <span class="card-index">02</span>
+            </button>
+            <div class="attraction-body">
+              <p class="card-kicker">12 metros de devoción</p>
+              <h3>Basílica de la Inmaculada</h3>
+              <p class="card-text">Una Virgen monumental tallada en cedro, una de las imágenes bajo techo más grandes de Latinoamérica.</p>
+              <div class="card-meta">
+                <span><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg> Centro histórico</span>
+              </div>
+              <button class="link-arrow link-arrow--button" type="button" data-attraction="basilica">
+                Descubrir
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="attraction-card reveal" data-category="cultura" style="--delay:.12s">
+            <button class="attraction-media" type="button" data-attraction="kiosco" aria-label="Ver detalles del Kiosco Mudéjar">
+              <img src="img/atractivo-kiosco.jpg" alt="Kiosco mudéjar de madera en la Plaza de Armas de Chignahuapan" loading="lazy">
+              <span class="tag tag-culture">Cultura</span>
+              <span class="card-index">03</span>
+            </button>
+            <div class="attraction-body">
+              <p class="card-kicker">Único en México</p>
+              <h3>Kiosco mudéjar</h3>
+              <p class="card-text">Madera, color y una fuente bajo su techado. El corazón de la Plaza de Armas, construido a principios del siglo XX.</p>
+              <div class="card-meta">
+                <span><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg> Plaza de Armas</span>
+              </div>
+              <button class="link-arrow link-arrow--button" type="button" data-attraction="kiosco">
+                Descubrir
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="attraction-card reveal" data-category="bienestar" style="--delay:.18s">
+            <button class="attraction-media" type="button" data-attraction="termales" aria-label="Ver detalles de las Aguas Termales de Tenextla">
+              <img src="img/atractivo-termales.jpg" alt="Albercas de aguas termales rodeadas de bosque en Chignahuapan" loading="lazy">
+              <span class="tag tag-wellness">Bienestar</span>
+              <span class="card-index">04</span>
+            </button>
+            <div class="attraction-body">
+              <p class="card-kicker">Agua que abraza</p>
+              <h3>Aguas termales de Tenextla</h3>
+              <p class="card-text">Manantiales que brotan a 51 °C y albercas entre árboles. El plan perfecto después de caminar todo el día.</p>
+              <div class="card-meta">
+                <span><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg> Barrio de Tenextla</span>
+                <span><svg class="icon" aria-hidden="true"><use href="#i-thermo"></use></svg> 25–38 °C</span>
+              </div>
+              <button class="link-arrow link-arrow--button" type="button" data-attraction="termales">
+                Descubrir
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="attraction-card reveal" data-category="aventura" style="--delay:.24s">
+            <button class="attraction-media" type="button" data-attraction="cascada" aria-label="Ver detalles del Salto de Quetzalapan">
+              <img src="img/atractivo-cascada.jpg" alt="Caída de agua del Salto de Quetzalapan entre paredes de roca" loading="lazy">
+              <span class="tag tag-adventure">Aventura</span>
+              <span class="card-index">05</span>
+            </button>
+            <div class="attraction-body">
+              <p class="card-kicker">200 metros de vértigo</p>
+              <h3>Salto de Quetzalapan</h3>
+              <p class="card-text">Una de las caídas de agua más altas de Puebla. Miradores, senderos, puente colgante y tirolesa entre la neblina.</p>
+              <div class="card-meta">
+                <span><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg> 8 km del centro</span>
+              </div>
+              <button class="link-arrow link-arrow--button" type="button" data-attraction="cascada">
+                Descubrir
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="attraction-card reveal" data-category="artesania" style="--delay:.3s">
+            <button class="attraction-media" type="button" data-attraction="esferas" aria-label="Ver detalles de los Talleres de esferas">
+              <img src="img/atractivo-esferas.jpg" alt="Estantes llenos de esferas navideñas artesanales en un taller de Chignahuapan" loading="lazy">
+              <span class="tag tag-craft">Artesanía</span>
+              <span class="card-index">06</span>
+            </button>
+            <div class="attraction-body">
+              <p class="card-kicker">El arte que ilumina</p>
+              <h3>Talleres de esferas</h3>
+              <p class="card-text">Más de 200 talleres familiares donde el vidrio se sopla, se platea y se pinta a mano. La Navidad mexicana nace aquí.</p>
+              <div class="card-meta">
+                <span><svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg> Todo el año</span>
+                <span><svg class="icon" aria-hidden="true"><use href="#i-ornament"></use></svg> +200 talleres</span>
+              </div>
+              <button class="link-arrow link-arrow--button" type="button" data-attraction="esferas">
+                Descubrir
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+              </button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         03 · ESFERAS
+    ========================================================== -->
+    <section class="section esferas" id="esferas">
+      <div class="esferas-glow esferas-glow--one" aria-hidden="true"></div>
+      <div class="esferas-glow esferas-glow--two" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section-head section-head--light reveal">
+          <p class="eyebrow eyebrow-light"><span class="eyebrow-num">03</span> La capital de la esfera</p>
+          <h2 class="display">Aquí la Navidad<br><em>se sopla a fuego.</em></h2>
+          <p class="section-intro">
+            Chignahuapan produce más de 70 millones de esferas al año. En más de 200 talleres,
+            familias enteras repiten un ritual que pasa de mano en mano: vidrio al soplete,
+            baño de plata, pincel y paciencia.
+          </p>
+        </header>
+
+        <div class="esferas-grid">
+          <div class="esferas-media reveal">
+            <figure class="esferas-main">
+              <img src="img/esfera-pintado.jpg" alt="Artesano pintando a mano una esfera de vidrio en Chignahuapan" loading="lazy">
+              <figcaption>Pintado a mano · taller familiar</figcaption>
+            </figure>
+            <figure class="esferas-small esferas-small--top">
+              <img src="img/esfera-metalizado.jpg" alt="Proceso de metalizado de esferas de vidrio" loading="lazy">
+            </figure>
+            <figure class="esferas-small esferas-small--bottom">
+              <img src="img/esfera-colgante.jpg" alt="Esferas navideñas colgadas en un taller" loading="lazy">
+            </figure>
+            <div class="esferas-stat">
+              <strong>70M</strong>
+              <span>esferas al año</span>
+            </div>
+          </div>
+
+          <div class="esferas-copy reveal" style="--delay:.12s">
+            <p class="lead lead--light">
+              No son adornos cualquiera. Cada esfera pasa por manos que conocen el fuego,
+              el vidrio y el tiempo exacto que necesita para convertirse en espejo.
+            </p>
+
+            <ol class="process">
+              <li>
+                <span>01</span>
+                <div>
+                  <h3>Soplar</h3>
+                  <p>El vidrio se calienta y se infla con aire hasta darle su forma.</p>
+                </div>
+              </li>
+              <li>
+                <span>02</span>
+                <div>
+                  <h3>Platear</h3>
+                  <p>Un baño de nitrato de plata convierte la esfera en espejo.</p>
+                </div>
+              </li>
+              <li>
+                <span>03</span>
+                <div>
+                  <h3>Pintar</h3>
+                  <p>Flores, copos y estrellas se dibujan a mano, una por una.</p>
+                </div>
+              </li>
+              <li>
+                <span>04</span>
+                <div>
+                  <h3>Encasquillar</h3>
+                  <p>Se corta, se corona y se ensarta el hilo que la colgará.</p>
+                </div>
+              </li>
+            </ol>
+
+            <div class="esferas-actions">
+              <a class="btn btn-gold" href="#taller">
+                <svg class="icon" aria-hidden="true"><use href="#i-sparkles"></use></svg>
+                Diseña tu esfera
+              </a>
+              <a class="link-arrow link-arrow--light" href="#atractivos">
+                Conoce los talleres
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <blockquote class="esferas-quote reveal">
+          <p>«La esfera no se fabrica: se le enseña a brillar.»</p>
+          <cite>Maestros artesanos de Chignahuapan</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         04 · FESTIVAL
+    ========================================================== -->
+    <section class="section festival" id="festival">
+      <div class="container">
+        <div class="festival-grid">
+          <div class="festival-copy reveal">
+            <p class="eyebrow eyebrow-light"><span class="eyebrow-num">04</span> 1 y 2 de noviembre</p>
+            <h2 class="display">La luz vuelve<br><em>a la laguna.</em></h2>
+            <p class="lead lead--light">
+              Cada 1 y 2 de noviembre, la Marcha de las Antorchas sale del centro y llega
+              a la laguna. Allí, una pirámide flotante, tapetes de aserrín y miles de veladoras
+              cuentan el viaje de las almas hacia el Mictlán.
+            </p>
+            <p class="festival-note">Uno de los festivales de Día de Muertos más conmovedores de México.</p>
+
+            <ul class="festival-highlights">
+              <li>
+                <span class="highlight-icon"><svg class="icon" aria-hidden="true"><use href="#i-sparkles"></use></svg></span>
+                <div><strong>Marcha de las antorchas</strong><p>Del centro histórico a la orilla de la laguna.</p></div>
+              </li>
+              <li>
+                <span class="highlight-icon"><svg class="icon" aria-hidden="true"><use href="#i-water"></use></svg></span>
+                <div><strong>Pirámide flotante</strong><p>Escenario de luz, danza prehispánica y música.</p></div>
+              </li>
+              <li>
+                <span class="highlight-icon"><svg class="icon" aria-hidden="true"><use href="#i-leaf"></use></svg></span>
+                <div><strong>Tapetes y cempasúchil</strong><p>Arte efímero hecho por manos locales.</p></div>
+              </li>
+            </ul>
+
+            <a class="btn btn-outline-light" href="#agenda">
+              <svg class="icon" aria-hidden="true"><use href="#i-calendar"></use></svg>
+              Ver el calendario
+            </a>
+          </div>
+
+          <div class="festival-media reveal" style="--delay:.12s">
+            <figure class="festival-main">
+              <img src="img/festival-ofrenda.jpg" alt="Ofrenda de las Mil Luces durante el Festival de la Luz y la Vida en Chignahuapan" loading="lazy">
+              <figcaption>Ofrenda de las Mil Luces</figcaption>
+            </figure>
+            <figure class="festival-small festival-small--one">
+              <img src="img/festival-tapete.jpg" alt="Tapete de aserrín y flores en una calle de Chignahuapan" loading="lazy">
+            </figure>
+            <figure class="festival-small festival-small--two">
+              <img src="img/festival-arbol.jpg" alt="Árbol navideño monumental en la plaza de Chignahuapan" loading="lazy">
+            </figure>
+          </div>
+        </div>
+
+        <div class="agenda reveal" id="agenda">
+          <div class="agenda-head">
+            <h3>Calendario de fiesta</h3>
+            <p>Fechas orientativas. Confirma la programación oficial del año antes de viajar.</p>
+          </div>
+          <div class="agenda-grid">
+            <article class="agenda-item">
+              <span class="agenda-date">25 JUL</span>
+              <h4>Fiesta de Santiago Apóstol</h4>
+              <p>Feria, procesiones y música en el centro histórico.</p>
+            </article>
+            <article class="agenda-item">
+              <span class="agenda-date">1–2 NOV</span>
+              <h4>Festival de la Luz y la Vida</h4>
+              <p>Antorchas, pirámide flotante y tradición en la laguna.</p>
+            </article>
+            <article class="agenda-item">
+              <span class="agenda-date">NOV–DIC</span>
+              <h4>Feria del Árbol y la Esfera</h4>
+              <p>La plaza se llena de esferas, luces y talleres.</p>
+            </article>
+            <article class="agenda-item">
+              <span class="agenda-date">8 DIC</span>
+              <h4>Inmaculada Concepción</h4>
+              <p>La fiesta patronal de la Basílica y su Virgen de cedro.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         05 · TALLER VIRTUAL
+    ========================================================== -->
+    <section class="section workshop" id="taller">
+      <div class="container">
+        <header class="section-head split reveal">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-num">05</span> Taller virtual</p>
+            <h2 class="display">Diseña tu esfera.<br><em>Llévatela a casa.</em></h2>
+          </div>
+          <p class="section-intro">
+            Elige forma, color y acabado. Escribe tu nombre y descarga tu boceto.
+            En Chignahuapan, un maestro artesano puede hacerlo realidad.
+          </p>
+        </header>
+
+        <div class="workshop-shell reveal">
+          <div class="workshop-preview">
+            <div class="preview-label">
+              <span class="live-dot"></span>
+              Vista previa en vivo
+              <span class="preview-chip" id="ornament-summary">Redonda · Espejo</span>
+            </div>
+            <div class="canvas-wrap">
+              <canvas id="ornament-canvas" width="760" height="900" aria-label="Vista previa de tu esfera navideña personalizada"></canvas>
+            </div>
+            <p class="canvas-hint">Haz clic en la esfera para hacerla brillar.</p>
+            <div class="preview-actions">
+              <button class="btn btn-ghost-dark btn-small" type="button" id="btn-random">
+                <svg class="icon" aria-hidden="true"><use href="#i-sparkles"></use></svg>
+                ¡Sorpréndeme!
+              </button>
+              <button class="btn btn-ghost-dark btn-small" type="button" id="btn-reset">
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+                Reiniciar
+              </button>
+              <button class="btn btn-gold btn-small" type="button" id="btn-download">
+                <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
+                Descargar PNG
+              </button>
+            </div>
+          </div>
+
+          <div class="workshop-controls">
+            <fieldset class="control-group">
+              <legend><span>01</span> Forma del vidrio</legend>
+              <div class="option-grid option-grid--shapes" id="shape-options">
+                <button class="option option-shape is-active" type="button" data-shape="round" aria-pressed="true">
+                  <span class="shape-icon shape-round"></span> Redonda
+                </button>
+                <button class="option option-shape" type="button" data-shape="drop" aria-pressed="false">
+                  <span class="shape-icon shape-drop"></span> Lágrima
+                </button>
+                <button class="option option-shape" type="button" data-shape="bell" aria-pressed="false">
+                  <span class="shape-icon shape-bell"></span> Campana
+                </button>
+                <button class="option option-shape" type="button" data-shape="onion" aria-pressed="false">
+                  <span class="shape-icon shape-onion"></span> Diamante
+                </button>
+              </div>
+            </fieldset>
+
+            <fieldset class="control-group">
+              <legend><span>02</span> Color base</legend>
+              <div class="swatches" id="color-options">
+                <button class="swatch is-active" type="button" data-color="crimson" style="--swatch:#B3252B" aria-label="Rojo carmesí" aria-pressed="true"></button>
+                <button class="swatch" type="button" data-color="midnight" style="--swatch:#1C3B57" aria-label="Azul noche" aria-pressed="false"></button>
+                <button class="swatch" type="button" data-color="forest" style="--swatch:#1F5A45" aria-label="Verde bosque" aria-pressed="false"></button>
+                <button class="swatch" type="button" data-color="gold" style="--swatch:#C58A2A" aria-label="Dorado" aria-pressed="false"></button>
+                <button class="swatch" type="button" data-color="snow" style="--swatch:#F2EEE4" aria-label="Blanco nieve" aria-pressed="false"></button>
+                <button class="swatch" type="button" data-color="purple" style="--swatch:#6A3E7A" aria-label="Morado místico" aria-pressed="false"></button>
+                <button class="swatch" type="button" data-color="pink" style="--swatch:#C13B62" aria-label="Rosa mexicano" aria-pressed="false"></button>
+                <button class="swatch" type="button" data-color="lagoon" style="--swatch:#1E7A78" aria-label="Turquesa laguna" aria-pressed="false"></button>
+              </div>
+            </fieldset>
+
+            <fieldset class="control-group">
+              <legend><span>03</span> Acabado</legend>
+              <div class="option-grid option-grid--three" id="finish-options">
+                <button class="option is-active" type="button" data-finish="mirror" aria-pressed="true">Brillante espejo</button>
+                <button class="option" type="button" data-finish="matte" aria-pressed="false">Mate satinado</button>
+                <button class="option" type="button" data-finish="glitter" aria-pressed="false">Escarchado</button>
+              </div>
+            </fieldset>
+
+            <fieldset class="control-group">
+              <legend><span>04</span> Trazo artesanal</legend>
+              <div class="option-grid option-grid--three" id="pattern-options">
+                <button class="option is-active" type="button" data-pattern="waves" aria-pressed="true">Ondas</button>
+                <button class="option" type="button" data-pattern="stars" aria-pressed="false">Estrellas</button>
+                <button class="option" type="button" data-pattern="snow" aria-pressed="false">Copos</button>
+                <button class="option" type="button" data-pattern="stripes" aria-pressed="false">Franjas</button>
+                <button class="option" type="button" data-pattern="flower" aria-pressed="false">Nochebuena</button>
+                <button class="option" type="button" data-pattern="none" aria-pressed="false">Lisa</button>
+              </div>
+            </fieldset>
+
+            <fieldset class="control-group">
+              <legend><span>05</span> Diamantina</legend>
+              <div class="option-grid option-grid--four" id="accent-options">
+                <button class="option option-accent is-active" type="button" data-accent="gold" aria-pressed="true"><span style="--dot:#E8B85B"></span> Oro</button>
+                <button class="option option-accent" type="button" data-accent="silver" aria-pressed="false"><span style="--dot:#D9D7CE"></span> Plata</button>
+                <button class="option option-accent" type="button" data-accent="red" aria-pressed="false"><span style="--dot:#C4453C"></span> Rojo</button>
+                <button class="option option-accent" type="button" data-accent="green" aria-pressed="false"><span style="--dot:#4E9B78"></span> Verde</button>
+              </div>
+            </fieldset>
+
+            <div class="control-group control-group--text">
+              <label for="ornament-text"><span>06</span> Dedicatoria</label>
+              <div class="input-wrap">
+                <input id="ornament-text" type="text" maxlength="16" value="Chignahuapan" autocomplete="off" placeholder="Tu nombre">
+                <span id="char-count">11 / 16</span>
+              </div>
+              <p class="field-hint">Un nombre, una fecha o una palabra que te recuerde a Chignahuapan.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         06 · GASTRONOMÍA
+    ========================================================== -->
+    <section class="section food" id="sabores">
+      <div class="container">
+        <header class="section-head split reveal">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-num">06</span> Sabores de la sierra</p>
+            <h2 class="display">Una mesa con<br><em>nombre propio.</em></h2>
+          </div>
+          <p class="section-intro">
+            La cocina de Chignahuapan huele a leña, maíz y queso recién horneado.
+            Pide sin prisa y deja espacio para el pan.
+          </p>
+        </header>
+
+        <div class="rail-controls reveal">
+          <span>Desliza para probar</span>
+          <div>
+            <button class="rail-btn" type="button" id="food-prev" aria-label="Ver platillos anteriores">
+              <svg class="icon" aria-hidden="true"><use href="#i-chevron-left"></use></svg>
+            </button>
+            <button class="rail-btn" type="button" id="food-next" aria-label="Ver más platillos">
+              <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="food-rail reveal" id="food-rail" tabindex="0" aria-label="Platillos típicos de Chignahuapan">
+          <article class="food-card">
+            <div class="food-media">
+              <img src="img/gastro-pan.jpg" alt="Fachada de la Panadería La Inmaculada, famosa por su pan de queso en Chignahuapan" loading="lazy">
+              <span class="food-number">01</span>
+            </div>
+            <div class="food-body">
+              <span class="food-tag">Clásico local</span>
+              <h3>Pan de queso</h3>
+              <p>Horneado en leña y relleno de queso fresco. El aroma te encuentra antes que la panadería.</p>
+            </div>
+          </article>
+
+          <article class="food-card">
+            <div class="food-media">
+              <img src="img/gastro-barbacoa.jpg" alt="Barbacoa de borrego cocida bajo tierra en pencas de maguey" loading="lazy">
+              <span class="food-number">02</span>
+            </div>
+            <div class="food-body">
+              <span class="food-tag">Imperdible</span>
+              <h3>Barbacoa de hoyo</h3>
+              <p>Borrego envuelto en pencas de maguey, cocido bajo tierra. Consomé, garbanzo y salsa martajada.</p>
+            </div>
+          </article>
+
+          <article class="food-card">
+            <div class="food-media">
+              <img src="img/gastro-mole.jpg" alt="Plato de mole poblano con arroz" loading="lazy">
+              <span class="food-number">03</span>
+            </div>
+            <div class="food-body">
+              <span class="food-tag">Tradición</span>
+              <h3>Mole poblano</h3>
+              <p>Chiles, cacao y especias tostadas; una receta de fiesta servida con guajolote.</p>
+            </div>
+          </article>
+
+          <article class="food-card">
+            <div class="food-media">
+              <img src="img/gastro-tlacoyos.jpg" alt="Tlacoyos de masa de maíz rellenos de frijol con nopales" loading="lazy">
+              <span class="food-number">04</span>
+            </div>
+            <div class="food-body">
+              <span class="food-tag">Antojito</span>
+              <h3>Tlacoyos</h3>
+              <p>Masa de maíz rellena de haba o alberjón, nopales, queso y salsa verde.</p>
+            </div>
+          </article>
+
+          <article class="food-card">
+            <div class="food-media">
+              <img src="img/gastro-pulque.jpg" alt="Jícara de barro con pulque servida en Chignahuapan" loading="lazy">
+              <span class="food-number">05</span>
+            </div>
+            <div class="food-body">
+              <span class="food-tag">Ancestral</span>
+              <h3>Pulque curado</h3>
+              <p>Natural o curado con piñón, avena o frutos rojos. Una tradición de jícara en mano.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="food-note reveal">
+          <svg class="icon" aria-hidden="true"><use href="#i-route"></use></svg>
+          <p><strong>Ruta del sabor:</strong> empieza con un pan de queso calientito, sigue con barbacoa de hoyo y termina con un pulque curado en el portal.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         07 · PLANIFICADOR
+    ========================================================== -->
+    <section class="section planner" id="planifica">
+      <div class="container">
+        <header class="section-head split reveal">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-num">07</span> Planifica tu visita</p>
+            <h2 class="display">Tu viaje, en<br><em>tres decisiones.</em></h2>
+          </div>
+          <p class="section-intro">
+            Elige cuántos días tienes y cómo te gusta viajar. Te armamos una ruta base
+            con los imperdibles de Chignahuapan.
+          </p>
+        </header>
+
+        <div class="planner-shell reveal">
+          <div class="planner-controls">
+            <div class="planner-group">
+              <p class="planner-label"><span>01</span> ¿Cuántos días?</p>
+              <div class="segmented" id="days-selector" role="group" aria-label="Duración del viaje">
+                <button class="segmented-btn is-active" type="button" data-days="1" aria-pressed="true">1 día</button>
+                <button class="segmented-btn" type="button" data-days="2" aria-pressed="false">2 días</button>
+                <button class="segmented-btn" type="button" data-days="3" aria-pressed="false">3 días</button>
+              </div>
+            </div>
+
+            <div class="planner-group">
+              <p class="planner-label"><span>02</span> ¿Cómo viajas?</p>
+              <div class="style-selector" id="style-selector" role="group" aria-label="Estilo de viaje">
+                <button class="style-btn is-active" type="button" data-style="familiar" aria-pressed="true">
+                  <svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg>
+                  <span>Familiar</span>
+                </button>
+                <button class="style-btn" type="button" data-style="romantico" aria-pressed="false">
+                  <svg class="icon" aria-hidden="true"><use href="#i-sun"></use></svg>
+                  <span>Romántico</span>
+                </button>
+                <button class="style-btn" type="button" data-style="aventura" aria-pressed="false">
+                  <svg class="icon" aria-hidden="true"><use href="#i-mountain"></use></svg>
+                  <span>Aventura</span>
+                </button>
+                <button class="style-btn" type="button" data-style="cultural" aria-pressed="false">
+                  <svg class="icon" aria-hidden="true"><use href="#i-church"></use></svg>
+                  <span>Cultural</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="planner-tip">
+              <svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg>
+              <p>Ruta orientativa. Reserva hospedaje y talleres con anticipación en puentes y temporada de festivales.</p>
+            </div>
+          </div>
+
+          <div class="planner-output" aria-live="polite">
+            <div class="planner-output-head">
+              <div>
+                <p class="eyebrow">Tu ruta sugerida</p>
+                <h3 id="itinerary-title">Escapada de 1 día · Familiar</h3>
+              </div>
+              <button class="btn btn-ghost-dark btn-small" type="button" id="copy-plan">
+                <svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg>
+                Copiar
+              </button>
+            </div>
+            <div class="itinerary" id="itinerary"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         08 · INFORMACIÓN PRÁCTICA
+    ========================================================== -->
+    <section class="section practical" id="informacion">
+      <div class="container">
+        <header class="section-head split reveal">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-num">08</span> Antes de venir</p>
+            <h2 class="display">Todo lo que<br><em>necesitas saber.</em></h2>
+          </div>
+          <p class="section-intro">
+            Chignahuapan es un pueblo para caminar, comer y mirar. Con estos datos
+            tu viaje empieza antes de salir de casa.
+          </p>
+        </header>
+
+        <div class="practical-grid">
+          <article class="info-card reveal">
+            <span class="info-icon"><svg class="icon" aria-hidden="true"><use href="#i-route"></use></svg></span>
+            <h3>Cómo llegar</h3>
+            <ul class="info-list">
+              <li><strong>Desde CDMX</strong><span>185 km · 2 h 30 min por la autopista México–Pirámides–Tulancingo.</span></li>
+              <li><strong>Desde Puebla</strong><span>120 km · 2 h por la autopista Tlaxco–Tejocotal.</span></li>
+              <li><strong>En autobús</strong><span>Salidas desde TAPO (CDMX) y CAPU (Puebla).</span></li>
+            </ul>
+          </article>
+
+          <article class="info-card reveal" style="--delay:.08s">
+            <span class="info-icon"><svg class="icon" aria-hidden="true"><use href="#i-thermo"></use></svg></span>
+            <h3>Clima y equipaje</h3>
+            <p class="info-lead">Templado subhúmedo, con mañanas frescas y neblina sobre la laguna.</p>
+            <ul class="check-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Chamarra o suéter para la tarde.</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Calzado cómodo y antiderrapante.</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Traje de baño para las termales.</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Paraguas ligero en temporada de lluvias.</li>
+            </ul>
+          </article>
+
+          <article class="info-card reveal" style="--delay:.16s">
+            <span class="info-icon"><svg class="icon" aria-hidden="true"><use href="#i-ticket"></use></svg></span>
+            <h3>Tips de viajero</h3>
+            <ul class="check-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Lleva efectivo para talleres, lanchas y antojitos.</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Compra directo al artesano: cada pieza cuenta una historia.</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Combina tu visita con Zacatlán, a 25 minutos.</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Pregunta por la experiencia de pintar tu propia esfera.</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="map-card reveal">
+          <div class="map-info">
+            <p class="eyebrow"><span class="eyebrow-num">09</span> Ubicación</p>
+            <h3>En el corazón de la Sierra Norte.</h3>
+            <p>Chignahuapan, Puebla, México. C.P. 73300. El centro histórico se recorre a pie; el estacionamiento está en los alrededores de la Plaza de Armas.</p>
+            <div class="map-meta">
+              <span><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg> 19.8386° N, 98.0317° O</span>
+              <span><svg class="icon" aria-hidden="true"><use href="#i-mountain"></use></svg> 2,282 m s. n. m.</span>
+            </div>
+            <a class="link-arrow" href="https://www.google.com/maps/search/?api=1&amp;query=Chignahuapan%2C+Puebla%2C+M%C3%A9xico" target="_blank" rel="noopener">
+              Abrir en Google Maps
+              <svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>
+            </a>
+          </div>
+          <div class="map-frame">
+            <iframe
+              title="Mapa de Chignahuapan, Puebla"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=-98.055%2C19.825%2C-98.005%2C19.855&amp;layer=mapnik&amp;marker=19.8386%2C-98.0317"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         09 · GALERÍA
+    ========================================================== -->
+    <section class="section gallery" id="galeria">
+      <div class="container">
+        <header class="section-head split reveal">
+          <div>
+            <p class="eyebrow eyebrow-light"><span class="eyebrow-num">10</span> Postales</p>
+            <h2 class="display">Chignahuapan<br><em>en ocho miradas.</em></h2>
+          </div>
+          <p class="section-intro">
+            Un pueblo que se recuerda en detalles: la madera del kiosco, la luz de la laguna,
+            el brillo de una esfera recién pintada.
+          </p>
+        </header>
+
+        <div class="gallery-grid reveal" id="gallery-grid">
+          <button class="gallery-item g-wide g-tall" type="button" data-full="img/galeria-kiosco-noche.jpg" data-caption="Kiosco mudéjar de noche · Plaza de Armas">
+            <img src="img/galeria-kiosco-noche.jpg" alt="Kiosco mudéjar de Chignahuapan iluminado de noche" loading="lazy">
+            <span class="gallery-caption">Kiosco mudéjar de noche</span>
+          </button>
+          <button class="gallery-item" type="button" data-full="img/galeria-basilica-interior.jpg" data-caption="Interior de la Basílica de la Inmaculada">
+            <img src="img/galeria-basilica-interior.jpg" alt="Interior de la Basílica de la Inmaculada Concepción con la Virgen monumental" loading="lazy">
+            <span class="gallery-caption">Basílica de la Inmaculada</span>
+          </button>
+          <button class="gallery-item g-tall" type="button" data-full="img/galeria-cascada.jpg" data-caption="Salto de Quetzalapan">
+            <img src="img/galeria-cascada.jpg" alt="Salto de Quetzalapan entre la vegetación" loading="lazy">
+            <span class="gallery-caption">Salto de Quetzalapan</span>
+          </button>
+          <button class="gallery-item" type="button" data-full="img/galeria-parroquia.jpg" data-caption="Parroquia de Santiago Apóstol">
+            <img src="img/galeria-parroquia.jpg" alt="Parroquia de Santiago Apóstol de Chignahuapan" loading="lazy">
+            <span class="gallery-caption">Parroquia de Santiago</span>
+          </button>
+          <button class="gallery-item" type="button" data-full="img/galeria-esferas.jpg" data-caption="Esferas navideñas hechas a mano">
+            <img src="img/galeria-esferas.jpg" alt="Esferas navideñas artesanales de Chignahuapan" loading="lazy">
+            <span class="gallery-caption">Esferas hechas a mano</span>
+          </button>
+          <button class="gallery-item" type="button" data-full="img/galeria-festival.jpg" data-caption="Festival de la Luz y la Vida">
+            <img src="img/galeria-festival.jpg" alt="Ofrenda y luces del Festival de la Luz y la Vida" loading="lazy">
+            <span class="gallery-caption">Festival de la Luz</span>
+          </button>
+          <button class="gallery-item" type="button" data-full="img/galeria-pan.jpg" data-caption="Pan de queso en la Panadería La Inmaculada">
+            <img src="img/galeria-pan.jpg" alt="Panadería La Inmaculada en Chignahuapan" loading="lazy">
+            <span class="gallery-caption">Pan de queso</span>
+          </button>
+          <button class="gallery-item" type="button" data-full="img/galeria-calle.jpg" data-caption="Calles del centro histórico">
+            <img src="img/galeria-calle.jpg" alt="Calle del centro histórico de Chignahuapan" loading="lazy">
+            <span class="gallery-caption">Calles del centro</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+  ========================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-cta reveal">
+      <p class="eyebrow eyebrow-light"><span class="eyebrow-num">11</span> Nos vemos pronto</p>
+      <h2 class="display">La próxima esfera<br><em>puede ser la tuya.</em></h2>
+      <div class="footer-cta-actions">
+        <a class="btn btn-gold" href="#taller">
+          <svg class="icon" aria-hidden="true"><use href="#i-sparkles"></use></svg>
+          Diseña tu esfera
+        </a>
+        <a class="btn btn-outline-light" href="#planifica">Arma tu ruta</a>
+      </div>
+    </div>
+
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand brand--footer" href="#inicio">
+          <span class="brand-mark"><svg aria-hidden="true"><use href="#logo-mark"></use></svg></span>
+          <span class="brand-text"><strong>Chignahuapan</strong><small>Pueblo Mágico · Puebla</small></span>
+        </a>
+        <p>Donde el agua, la madera y el vidrio se vuelven magia. Una guía para descubrir la Sierra Norte de Puebla con calma.</p>
+        <p class="footer-hashtag">#Chignahuapan</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Explora</h3>
+        <a href="#descubre">Descubre</a>
+        <a href="#atractivos">Atractivos</a>
+        <a href="#esferas">Esferas</a>
+        <a href="#festival">Festival</a>
+        <a href="#sabores">Sabores</a>
+      </div>
+
+      <div class="footer-col">
+        <h3>Planifica</h3>
+        <a href="#planifica">Rutas sugeridas</a>
+        <a href="#informacion">Cómo llegar</a>
+        <a href="#agenda">Calendario</a>
+        <a href="#taller">Taller virtual</a>
+        <a href="#galeria">Galería</a>
+      </div>
+
+      <div class="footer-col footer-col--info">
+        <h3>Información</h3>
+        <p><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg> Plaza de Armas, Centro Histórico, Chignahuapan, Puebla.</p>
+        <p><svg class="icon" aria-hidden="true"><use href="#i-calendar"></use></svg> Fechas orientativas; confirma la programación oficial.</p>
+        <a class="footer-credits-link" href="CREDITOS.md" target="_blank" rel="noopener">Créditos de las fotografías</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> Chignahuapan · Guía informativa independiente. No es el sitio oficial del municipio.</p>
+      <p>Hecho con <svg class="icon icon-heart" aria-hidden="true"><use href="#i-heart"></use></svg> para la Sierra Norte.</p>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       MODAL DE ATRACTIVOS
+  ========================================================== -->
+  <div class="modal" id="attraction-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel">
+      <button class="modal-close" type="button" aria-label="Cerrar" data-close-modal>
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+      <div class="modal-media">
+        <img id="modal-img" src="img/atractivo-laguna.jpg" alt="">
+        <span class="tag" id="modal-tag">Naturaleza</span>
+      </div>
+      <div class="modal-content">
+        <p class="eyebrow" id="modal-kicker">Nueve ojos de agua</p>
+        <h3 id="modal-title">Laguna de Chignahuapan</h3>
+        <p class="modal-desc" id="modal-desc"></p>
+        <div class="modal-tip">
+          <strong><svg class="icon" aria-hidden="true"><use href="#i-sparkles"></use></svg> Tip del viajero</strong>
+          <p id="modal-tip"></p>
+        </div>
+        <ul class="modal-meta" id="modal-meta"></ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       LIGHTBOX
+  ========================================================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Galería de fotografías">
+    <button class="lightbox-close" type="button" aria-label="Cerrar galería" data-lightbox-close>
+      <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+    </button>
+    <button class="lightbox-arrow lightbox-arrow--prev" type="button" aria-label="Fotografía anterior" data-lightbox-prev>
+      <svg class="icon" aria-hidden="true"><use href="#i-chevron-left"></use></svg>
+    </button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="">
+      <figcaption>
+        <span id="lightbox-caption"></span>
+        <span id="lightbox-counter" class="lightbox-counter"></span>
+      </figcaption>
+    </figure>
+    <button class="lightbox-arrow lightbox-arrow--next" type="button" aria-label="Fotografía siguiente" data-lightbox-next>
+      <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+    </button>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>
+    <span id="toast-message">Listo</span>
+  </div>
+
+  <!-- Volver arriba -->
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Volver arriba">
+    <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+  </button>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
